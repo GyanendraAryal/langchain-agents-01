@@ -320,6 +320,7 @@ dependencies = [
     { name = "langchain-community" },
     { name = "langchain-core" },
     { name = "langchain-experimental" },
+    { name = "pydantic" },
     { name = "pypdf" },
 ]
 
@@ -330,6 +331,7 @@ requires-dist = [
     { name = "langchain-community", specifier = ">=0.4.2" },
     { name = "langchain-core", specifier = ">=1.9.5" },
     { name = "langchain-experimental", specifier = ">=0.4.2" },
+    { name = "pydantic", specifier = ">=2.14.4" },
     { name = "pypdf", specifier = ">=7.4.2" },
 ]
 
